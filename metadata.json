@@ -1,0 +1,6 @@
+{
+  "name": "What To Do",
+  "description": "A simple and elegant Android to-do list app for creating, editing, completing, and deleting daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
